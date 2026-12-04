@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sua ficha de inscrição · Somos Cênica</title>
+<meta name="description" content="Preencha sua ficha e reserve sua vaga.">
+<meta name="theme-color" content="#1d1424">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="/matricula/matricula.css">
+<script src="/matricula/matricula.js" defer></script>
+</head>
+<body data-pagina="ficha">
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/"><img src="/icons/icon-192.png" alt="" width="34" height="34">Somos <em>Cênica</em></a>
+    <nav aria-label="Navegação"><a href="/matricula/">Turmas abertas</a></nav>
+  </div>
+</header>
+<main class="secao">
+  <div class="wrap estreito stack">
+    <a href="/matricula/" class="fine">← Ver todas as turmas</a>
+    <div>
+      <span class="eyebrow">Passo 1 de 2 · Sua ficha</span>
+      <h1 style="margin-top:8px;font-size:clamp(2rem,8vw,3rem)">Conte um pouco sobre você</h1>
+    </div>
+    <div id="turma" aria-live="polite"><div class="esqueleto" style="height:150px" aria-hidden="true"></div></div>
+    <form id="ficha" class="form" novalidate hidden>
+      <div class="campo">
+        <label for="nome">Nome completo</label>
+        <input id="nome" name="nome" autocomplete="name" required maxlength="120">
+      </div>
+      <div class="duas">
+        <div class="campo">
+          <label for="cpf">CPF</label>
+          <input id="cpf" name="cpf" inputmode="numeric" autocomplete="off" required placeholder="000.000.000-00" maxlength="14">
+          <span class="dica">Usado só para emitir a cobrança.</span>
+        </div>
+        <div class="campo">
+          <label for="whatsapp">WhatsApp</label>
+          <input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" required placeholder="(85) 9 0000-0000">
+        </div>
+      </div>
+      <div class="duas">
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="160">
+        </div>
+        <div class="campo">
+          <label for="cidade">Cidade onde você mora</label>
+          <input id="cidade" name="cidade" autocomplete="address-level2" required maxlength="80" list="cidades">
+          <datalist id="cidades"><option value="Fortaleza"><option value="Teresina"></datalist>
+        </div>
+      </div>
+      <div class="campo pergunta">
+        <label for="intencao">O que você quer ensaiar na sua vida?</label>
+        <span class="dica">Uma conversa difícil, falar em público, dizer não, se apresentar numa entrevista... Só a equipe da escola lê.</span>
+        <textarea id="intencao" name="intencao" maxlength="1000"></textarea>
+      </div>
+      <details class="cupom">
+        <summary>Tenho um cupom</summary>
+        <div class="campo">
+          <label for="cupom" class="sr">Código do cupom</label>
+          <div class="cupom-linha">
+            <input id="cupom" name="cupom" autocomplete="off" autocapitalize="characters" maxlength="40" placeholder="Código do cupom">
+            <button class="btn btn-ghost" type="button" id="aplicar-cupom">Aplicar</button>
+          </div>
+          <p class="fine" id="cupom-msg" role="status"></p>
+        </div>
+      </details>
+      <label class="check">
+        <input type="checkbox" name="consentimento" required>
+        <span>Li e concordo com a <a href="/politica-de-privacidade" target="_blank">política de privacidade</a>. Meus dados serão usados para a matrícula, o pagamento e o contato sobre o curso.</span>
+      </label>
+      <label class="check">
+        <input type="checkbox" name="marketing">
+        <span>Quero receber por e-mail novidades e próximas turmas da Somos Cênica. (Opcional)</span>
+      </label>
+      <div id="turnstile" hidden></div>
+      <p class="erro-geral" id="erro-geral" role="alert" hidden></p>
+      <button class="btn btn-primary btn-bloco" type="submit">Reservar minha vaga <span aria-hidden="true">→</span></button>
+      <p class="fine">Sua vaga fica guardada por <span id="minutos">30</span> minutos enquanto você escolhe como pagar.</p>
+    </form>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Somos Cênica · Fortaleza (CE) e Teresina (PI)</span>
+    <span><a href="/politica-de-privacidade">Privacidade</a> · <a href="https://wa.me/5585997041061" target="_blank" rel="noopener">WhatsApp (85) 99704-1061</a></span>
+  </div>
+</footer>
+</body>
+</html>

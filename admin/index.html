@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin · Somos Cênica</title>
+<meta name="theme-color" content="#1d1424">
+<link rel="icon" type="image/png" href="/icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="/matricula/matricula.css">
+<link rel="stylesheet" href="/admin/admin.css">
+<script src="/admin/admin.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/admin/"><img src="/icons/icon-192.png" alt="" width="34" height="34">Somos <em>Cênica</em></a>
+    <button class="link sair" type="button" id="sair" hidden>Sair</button>
+  </div>
+</header>
+
+<main class="secao">
+  <div class="wrap">
+    <section id="login" hidden>
+      <form class="form estreito" id="form-login" style="margin:0 auto" novalidate>
+        <h1 style="font-size:2.2rem">Painel da escola</h1>
+        <div class="campo">
+          <label for="senha">Senha</label>
+          <input id="senha" name="senha" type="password" autocomplete="current-password" required>
+        </div>
+        <p class="erro-geral" id="erro-login" role="alert" hidden></p>
+        <button class="btn btn-primary btn-bloco" type="submit">Entrar</button>
+      </form>
+    </section>
+
+    <section id="painel" hidden>
+      <nav class="abas" id="abas" aria-label="Seções do painel">
+        <button type="button" data-aba="resumo">Resumo</button>
+        <button type="button" data-aba="matriculas">Matrículas</button>
+        <button type="button" data-aba="turmas">Turmas</button>
+        <button type="button" data-aba="cursos">Cursos</button>
+        <button type="button" data-aba="cupons">Cupons</button>
+        <button type="button" data-aba="espera">Lista de espera</button>
+        <button type="button" data-aba="ajustes">Ajustes</button>
+      </nav>
+      <div id="conteudo" aria-live="polite"></div>
+    </section>
+  </div>
+</main>
+
+<dialog id="dialogo">
+  <form method="dialog" id="form-dialogo" class="form" novalidate>
+    <h2 id="dialogo-titulo"></h2>
+    <div id="dialogo-campos" class="stack"></div>
+    <p class="erro-geral" id="dialogo-erro" role="alert" hidden></p>
+    <div class="linha-botoes">
+      <button class="btn btn-ghost" type="button" id="dialogo-cancelar">Cancelar</button>
+      <button class="btn btn-primary" type="submit" id="dialogo-salvar">Salvar</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="toast" class="offline" role="status" hidden></div>
+</body>
+</html>

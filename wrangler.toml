@@ -1,0 +1,12 @@
+# Cloudflare Pages: site estático na raiz + Functions em /functions + banco D1.
+# Este arquivo não tem segredos. Chaves e senhas ficam só no painel do Cloudflare (ou em .dev.vars, localmente).
+name = "somoscenica"
+pages_build_output_dir = "."
+compatibility_date = "2025-09-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "somoscenica-matriculas"
+# Troque pelo id que o comando `wrangler d1 create somoscenica-matriculas` mostrar (o id não é segredo).
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"

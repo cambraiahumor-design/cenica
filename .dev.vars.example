@@ -1,0 +1,27 @@
+# Copie para .dev.vars (que NÃO vai para o git) e preencha. Usado só no `wrangler pages dev`.
+# Em prévia e produção, cadastre os mesmos nomes no painel do Cloudflare Pages
+# (Settings > Variables and Secrets), sempre como "Secret".
+
+# Asaas: sandbox. Em produção use https://api.asaas.com/v3 e a chave $aact_prod_...
+ASAAS_API_URL=https://api-sandbox.asaas.com/v3
+ASAAS_API_KEY=
+# Token que você define ao criar o webhook no Asaas (32 a 255 caracteres, sem espaços).
+ASAAS_WEBHOOK_TOKEN=
+
+# Brevo
+BREVO_API_KEY=
+BREVO_SENDER_EMAIL=
+BREVO_SENDER_NAME=Somos Cênica
+# Opcional: id de um template transacional do Brevo. Vazio = usa o texto padrão do código.
+BREVO_TEMPLATE_MATRICULA=
+
+# Admin
+# Senha do /admin (mínimo 12 caracteres).
+ADMIN_PASSWORD=
+# Segredo aleatório para assinar a sessão (mínimo 32 caracteres).
+SESSION_SECRET=
+
+# Cloudflare Turnstile. Estas são as chaves PÚBLICAS de teste da Cloudflare (sempre aprovam).
+# Em produção, crie um widget no painel e troque pelas suas.
+TURNSTILE_SITE_KEY=1x00000000000000000000AA
+TURNSTILE_SECRET=1x0000000000000000000000000000000AA

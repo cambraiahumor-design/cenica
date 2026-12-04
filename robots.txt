@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /matricula/pagamento
+Disallow: /matricula/sucesso
 
 Sitemap: https://www.somoscenica.com.br/sitemap.xml
