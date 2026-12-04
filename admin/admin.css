@@ -1,0 +1,43 @@
+/* Painel /admin: complementa matricula.css */
+.sair { color: var(--stage-gold); }
+.abas { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 22px; scrollbar-width: thin; }
+.abas button { flex: none; font: 600 .92rem var(--body); border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 9px 14px; border-radius: 999px; cursor: pointer; min-height: 40px; }
+.abas button[aria-current="page"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.barra-acoes { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-bottom: 16px; }
+.barra-acoes .campo { min-width: 180px; flex: 1; }
+.barra-acoes .btn { min-height: 48px; }
+.cards-num { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-bottom: 22px; }
+.num { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+.num b { display: block; font-family: var(--display); font-size: 2rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.num span { font-size: .84rem; color: var(--muted); }
+.num.alerta { border-color: var(--accent); }
+.tabela-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); margin-bottom: 26px; }
+table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: .76rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td.num-col { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td .acoes { display: flex; flex-wrap: wrap; gap: 6px; }
+td .btn { min-height: 34px; padding: 6px 12px; font-size: .82rem; }
+.badge { display: inline-block; font-size: .74rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.badge.confirmada { color: var(--ok); }
+.badge.pendente { color: var(--gold); }
+.badge.cancelada, .badge.expirada { color: var(--muted); }
+.badge.alerta { color: var(--accent); }
+.mini { font-size: .82rem; color: var(--muted); }
+.ocupacao { display: grid; gap: 4px; min-width: 120px; }
+.ocupacao .barra { height: 6px; background: var(--bg-2); border-radius: 999px; overflow: hidden; display: flex; }
+.ocupacao .barra i { display: block; height: 100%; background: var(--accent); }
+.ocupacao .barra i.res { background: var(--gold); opacity: .6; }
+h2.secao-titulo { font-size: 1.8rem; margin: 8px 0 12px; }
+dialog { border: 0; padding: 0; background: transparent; width: min(560px, calc(100vw - 24px)); max-height: calc(100vh - 24px); }
+dialog::backdrop { background: rgba(15, 10, 19, .6); }
+dialog .form { max-height: calc(100vh - 40px); overflow: auto; }
+.linha-botoes { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
+@media (max-width: 700px) {
+  table.responsiva thead { display: none; }
+  table.responsiva tr { display: grid; gap: 4px; padding: 12px; border-bottom: 1px solid var(--line); }
+  table.responsiva td { border: 0; padding: 2px 0; }
+  table.responsiva td[data-rotulo]::before { content: attr(data-rotulo) ": "; font-size: .76rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  td.num-col { text-align: left; }
+}

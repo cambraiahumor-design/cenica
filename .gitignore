@@ -11,3 +11,8 @@ proposta/
 .netlify
 
 .vercel
+
+# Cloudflare / matrículas
+.dev.vars
+.wrangler/
+*.csv
