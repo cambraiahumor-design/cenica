@@ -7,6 +7,6 @@ compatibility_date = "2025-09-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "somoscenica-matriculas"
-# Banco criado na conta Cloudflare somos.cenica (região ENAM). O id não é segredo.
-database_id = "c5a8c224-f1c6-45c8-94c4-bb08bef6aa13"
+# Banco criado na conta Cloudflare cambraiahumor (região ENAM). O id não é segredo.
+database_id = "9192bc41-6738-434c-acd9-36af5cfa2b3c"
 migrations_dir = "migrations"
