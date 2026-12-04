@@ -7,6 +7,6 @@ compatibility_date = "2025-09-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "somoscenica-matriculas"
-# Troque pelo id que o comando `wrangler d1 create somoscenica-matriculas` mostrar (o id não é segredo).
-database_id = "00000000-0000-0000-0000-000000000000"
+# Banco criado na conta Cloudflare somos.cenica (região ENAM). O id não é segredo.
+database_id = "c5a8c224-f1c6-45c8-94c4-bb08bef6aa13"
 migrations_dir = "migrations"
